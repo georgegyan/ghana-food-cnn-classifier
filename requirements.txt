@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+pandas
+pyarrow
+pillow
+matplotlib
+scikit-learn
+tqdm
